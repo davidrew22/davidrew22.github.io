@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="765" viewBox="0 0 1360 765" role="img" aria-labelledby="title desc">
+  <title id="title">Rotten Tomatoes Forecaster</title>
+  <desc id="desc">A simple graphic for a forecasting dashboard that estimates final Rotten Tomatoes scores for Kalshi movie and TV markets.</desc>
+  <rect width="1360" height="765" fill="#f3f6f9"/>
+  <rect x="48" y="48" width="1264" height="669" rx="18" fill="#ffffff" stroke="#e1e7ed"/>
+  <rect x="48" y="48" width="1264" height="86" rx="18" fill="#18558a"/>
+  <rect x="48" y="104" width="1264" height="30" fill="#18558a"/>
+  <circle cx="92" cy="91" r="10" fill="#eef5fb"/>
+  <text x="118" y="99" fill="#ffffff" font-family="DM Sans, system-ui, sans-serif" font-size="28" font-weight="700">Rotten Tomatoes Forecaster</text>
+  <text x="1288" y="99" fill="#d6e6f4" font-family="DM Sans, system-ui, sans-serif" font-size="20" font-weight="600" text-anchor="end">Kalshi markets</text>
+
+  <rect x="88" y="174" width="560" height="230" rx="14" fill="#eef5fb"/>
+  <text x="116" y="214" fill="#18558a" font-family="DM Sans, system-ui, sans-serif" font-size="18" font-weight="700">Official score</text>
+  <text x="116" y="292" fill="#192231" font-family="DM Sans, system-ui, sans-serif" font-size="72" font-weight="700">RT</text>
+  <text x="116" y="344" fill="#505d6b" font-family="DM Sans, system-ui, sans-serif" font-size="22">Published All Critics score</text>
+  <rect x="116" y="364" width="220" height="12" rx="6" fill="#c5d7e8"/>
+  <rect x="116" y="364" width="148" height="12" rx="6" fill="#18558a"/>
+
+  <rect x="672" y="174" width="600" height="230" rx="14" fill="#f7fafc" stroke="#e1e7ed"/>
+  <text x="700" y="214" fill="#18558a" font-family="DM Sans, system-ui, sans-serif" font-size="18" font-weight="700">Forecast range</text>
+  <text x="700" y="268" fill="#192231" font-family="DM Sans, system-ui, sans-serif" font-size="28" font-weight="700">Possible final scores</text>
+  <text x="700" y="308" fill="#505d6b" font-family="DM Sans, system-ui, sans-serif" font-size="20">Movie and TV markets</text>
+  <rect x="700" y="344" width="520" height="18" rx="9" fill="#e1e7ed"/>
+  <rect x="812" y="344" width="248" height="18" rx="9" fill="#18558a"/>
+  <circle cx="936" cy="353" r="14" fill="#ffffff" stroke="#18558a" stroke-width="4"/>
+
+  <rect x="88" y="428" width="1184" height="241" rx="14" fill="#ffffff" stroke="#e1e7ed"/>
+  <text x="116" y="472" fill="#18558a" font-family="DM Sans, system-ui, sans-serif" font-size="18" font-weight="700">Market view</text>
+  <rect x="116" y="500" width="1128" height="1" fill="#e1e7ed"/>
+  <text x="116" y="546" fill="#505d6b" font-family="DM Sans, system-ui, sans-serif" font-size="20">Threshold</text>
+  <text x="430" y="546" fill="#505d6b" font-family="DM Sans, system-ui, sans-serif" font-size="20">Forecast</text>
+  <text x="116" y="598" fill="#192231" font-family="DM Sans, system-ui, sans-serif" font-size="22" font-weight="600">Movie market</text>
+  <rect x="430" y="580" width="280" height="14" rx="7" fill="#eef5fb"/>
+  <rect x="430" y="580" width="196" height="14" rx="7" fill="#18558a"/>
+  <text x="116" y="646" fill="#192231" font-family="DM Sans, system-ui, sans-serif" font-size="22" font-weight="600">TV market</text>
+  <rect x="430" y="628" width="280" height="14" rx="7" fill="#eef5fb"/>
+  <rect x="430" y="628" width="154" height="14" rx="7" fill="#18558a"/>
+</svg>

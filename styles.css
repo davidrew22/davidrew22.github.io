@@ -63,6 +63,9 @@ a:hover:is(.profile-link, .text-link), .section-nav a:hover, .footer a:hover, su
 .entry .text-link, .case-body .text-link { display: inline-block; margin-top: 7px; }
 
 .case-study, .project { border: 1px solid var(--rule); border-radius: 8px; }
+.case-study + .case-study { margin-top: 15px; }
+.repo-link { margin-top: 14px; }
+.repo-link .text-link { margin-top: 0; }
 .case-heading, .case-body, .project-body { padding: clamp(14px, 3vw, 24px); }
 .case-heading { padding-bottom: 0; }
 .case-heading h3 { font-size: 1.35rem; }
